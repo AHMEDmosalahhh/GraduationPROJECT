@@ -1,0 +1,19 @@
+
+{
+  "name": "PhishIt",
+  "description": "Advanced phishing detection system",
+  "keywords": ["phishing", "security", "detection", "ml"],
+  "website": "https://github.com/yourusername/phishit",
+  "repository": "https://github.com/yourusername/phishit",
+  "logo": "https://yourdomain.com/logo.png",
+  "success_url": "/",
+  "env": {
+    "FLASK_ENV": "production",
+    "PYTHONPATH": "."
+  },
+  "buildpacks": [
+    {
+      "url": "heroku/python"
+    }
+  ]
+}
